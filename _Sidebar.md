@@ -1,2 +1,4 @@
 # Bibliotecas
-[[Biblioteca Plain]]
+**[[Biblioteca Plain]]**
+
+**[[Biblioteca Manifest]]**
