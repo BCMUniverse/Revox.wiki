@@ -3,4 +3,4 @@
 
 **[[Biblioteca Plain]]**
 
-**[[Bilbioteca TypeParser]]**
+**[[Biblioteca TypeParser]]**
